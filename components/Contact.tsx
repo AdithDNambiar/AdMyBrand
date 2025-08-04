@@ -1,4 +1,3 @@
-// components/Contact.tsx
 export default function Contact() {
   return (
     <section className="px-6 py-20 bg-gray-100 dark:bg-gray-900">

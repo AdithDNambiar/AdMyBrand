@@ -2,7 +2,6 @@
 
 import dynamic from "next/dynamic";
 
-// Dynamically import all components with SSR disabled
 const Hero = dynamic(() => import("../../components/Hero"), { ssr: false });
 const Features = dynamic(() => import("../../components/Features"), { ssr: false });
 const Pricing = dynamic(() => import("../../components/Pricing"), { ssr: false });
@@ -17,12 +16,12 @@ const Blog = dynamic(() => import("../../components/Blog"), { ssr: false });
 export default function Home() {
   return (
     <main className="text-white">
-      {/* Top Section with Gradient */}
+      
       <section className="bg-gradient-to-b from-[#091e34] to-black">
         <Hero />
       </section>
 
-      {/* Alternating Sections */}
+     
       <section className="bg-[#0d1b2a]">
         <Features />
       </section>
