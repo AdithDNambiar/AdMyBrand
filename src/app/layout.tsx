@@ -2,7 +2,7 @@ import "./globals.css"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
-  title: "Premium Landing Page",
+  title: "AdMyBrand",
   description: "Sell your SaaS or service with style!",
   icons: {
     icon: "/logo.png",
